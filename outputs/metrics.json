@@ -1,0 +1,20 @@
+{
+  "raw_rows": 541909,
+  "raw_duplicate_rows": 5268,
+  "clean_rows": 536641,
+  "valid_rows": 524878,
+  "invalid_dates": 0,
+  "invalid_numeric_rows": 0,
+  "negative_quantity_rows": 10587,
+  "non_positive_price_rows": 2512,
+  "total_revenue": 10642110.804000001,
+  "valid_orders": 19960,
+  "total_units": 5572420.0,
+  "average_order_value": 533.1718839679359,
+  "average_line_revenue": 20.275398862211794,
+  "median_line_revenue": 9.92,
+  "date_start": "2010-12-01",
+  "date_end": "2011-12-09",
+  "countries": 38,
+  "products": 4015
+}
